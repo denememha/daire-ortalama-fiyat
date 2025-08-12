@@ -1,0 +1,11 @@
+province,district,neighborhood,room_count,bathroom_count,area,building_age,floor,price
+Istanbul,Kadıköy,Moda,2,1,100,10,5,2000000
+Istanbul,Kadıköy,Moda,3,2,150,5,3,3500000
+Istanbul,Kadıköy,Fikirtepe,2,1,90,15,4,1500000
+Istanbul,Beşiktaş,Etiler,3,2,130,10,2,4000000
+Ankara,Çankaya,Kızılay,2,1,80,20,7,1200000
+Ankara,Çankaya,Bahçelievler,3,2,120,10,3,2000000
+Izmir,Karşıyaka,Bostanlı,2,1,90,5,2,1700000
+Izmir,Bornova,Küçükpark,1,1,60,3,1,800000
+Istanbul,Üsküdar,Altunizade,3,2,140,8,4,3000000
+Istanbul,Bakırköy,Ataköy,2,1,110,12,6,2200000
